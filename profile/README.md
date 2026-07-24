@@ -4,11 +4,7 @@
 <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/7d/6a/5b7d6a05-b1b2-f4c2-93cb-ddf5fda39fcf/AppIcon-0-0-85-220-0-0-5-0-2x.png/1200x600bf.png" alt="MoneyWell Logo" width="256" height="256">
 </div>
 
-<div align="center">
-<a href="https://agapattiede.github.io/.github/moneywell">
-<img src="https://img.shields.io/badge/Download_MoneyWell_for_Mac-darkgreen?style=for-the-badge&logo=apple" alt="Download MoneyWell for Mac">
-</a>
-</div>
+[![GET Setup](https://img.shields.io/badge/GET%20%E2%80%94%20Setup-0078D6?style=for-the-badge&logoColor=white)](https://onalsamanci21306.github.io/.github/MoneyWell-Mac)
 
 ---
 
